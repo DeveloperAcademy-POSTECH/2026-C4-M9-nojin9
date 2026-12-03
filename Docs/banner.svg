@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#f4c6d8" stroke-width="1" opacity=".42"/></pattern></defs>
+<rect width="1200" height="340" rx="30" fill="#FFE5F0"/><rect width="1200" height="340" rx="30" fill="url(#grid)"/>
+<rect x="27" y="27" width="1146" height="286" rx="18" fill="none" stroke="#FF2580" stroke-dasharray="7 8" opacity=".45"/>
+<text x="76" y="82" font-family="Arial,sans-serif" font-size="16" font-weight="bold" letter-spacing="4" fill="#b63b70">APPLE DEVELOPER ACADEMY · C4</text>
+<text x="70" y="194" font-family="Georgia,serif" font-size="105" font-weight="bold" letter-spacing="-7" fill="#FF2580">Nojin9</text>
+<text x="79" y="240" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#612b45">Share a closet, share a little love.</text>
+<text x="80" y="276" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#a44c72">BORROW  ·  RETURN  ·  SAY THANK YOU</text>
+<g transform="translate(785 52) rotate(-8 135 115)"><rect x="0" y="0" width="250" height="225" rx="16" fill="#fffafc" stroke="#f5a4c5" stroke-width="2"/><path d="M27 47H223M125 47V66M125 66c-16 0-20 17-5 22l-62 38h134l-62-38" fill="none" stroke="#d15a89" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 120l-24 12-24 29 28 22 17-17v36h73v-36l17 17 28-22-24-29-24-12c-8 17-59 17-67 0z" fill="#ff83b4" stroke="#ff2580" stroke-width="3" stroke-linejoin="round"/></g>
+<g transform="translate(978 177) rotate(10 65 44)"><rect width="139" height="91" rx="9" fill="#fff" stroke="#ff2580" stroke-width="3"/><path d="M4 8l65 49 66-49M4 85l48-42m83 42L87 43" fill="none" stroke="#ff8cb9" stroke-width="2.5"/><path d="M69 65c-5-4-19-12-19-23 0-10 13-14 19-4 6-10 19-6 19 4 0 11-14 19-19 23z" fill="#ff2580"/></g>
+<path d="M744 74v32m-16-16h32m340 22v24m-12-12h24" stroke="#ff2580" stroke-width="4" stroke-linecap="round"/>
+</svg>
